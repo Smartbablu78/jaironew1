@@ -618,5 +618,17 @@ body {
   }
 }
 
+/* FIX: EQUAL SPACE BETWEEN THREE BUTTONS */
+
+.whatsapp-button,
+.telegram-button {
+  margin-bottom: 20px !important;
+}
+
+.platform-button {
+  margin-bottom: 0 !important;
+}
+
+
 
 
