@@ -618,3 +618,15 @@ body {
   }
 }
 
+/* Equal spacing between all three buttons */
+.whatsapp-button,
+.telegram-button,
+.platform-button {
+  margin-bottom: 20px;
+}
+
+.platform-button {
+  margin-bottom: 0;
+}
+
+
