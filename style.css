@@ -608,16 +608,6 @@ body {
   filter: brightness(1.10);
 }
 
-/* MOBILE RESPONSIVE */
-@media (max-width: 600px) {
-  .whatsapp-button,
-  .platform-button {
-    min-height: 74px;
-    gap: 10px;
-    padding: 9px 16px;
-  }
-}
-
 /* FIX: EQUAL SPACE BETWEEN THREE BUTTONS */
 
 .whatsapp-button,
@@ -628,6 +618,17 @@ body {
 .platform-button {
   margin-bottom: 0 !important;
 }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .whatsapp-button,
+  .platform-button {
+    min-height: 74px;
+    gap: 10px;
+    padding: 9px 16px;
+  }
+}
+
 
 
 
